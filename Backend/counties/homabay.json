@@ -1,0 +1,21 @@
+{
+    "place_id": 33362522,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 34358485,
+    "lat": "-0.6027464",
+    "lon": "34.4856930",
+    "class": "highway",
+    "type": "trunk",
+    "place_rank": 26,
+    "importance": 0.0533814732585641,
+    "addresstype": "road",
+    "name": "Homabay-Rongo",
+    "display_name": "Homabay-Rongo, Rodi, Homa Bay Town, Homa Bay County, Kenya",
+    "boundingbox": [
+      "-0.6248015",
+      "-0.5786324",
+      "34.4717343",
+      "34.5031777"
+    ]
+  }

@@ -1,0 +1,21 @@
+{
+    "place_id": 406018016,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 14649082,
+    "lat": "-0.4597932",
+    "lon": "36.1007930",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.454114737510745,
+    "addresstype": "state",
+    "name": "Nakuru",
+    "display_name": "Nakuru, Kenya",
+    "boundingbox": [
+      "-1.1546926",
+      "0.2336296",
+      "35.4144950",
+      "36.5983329"
+    ]
+  }

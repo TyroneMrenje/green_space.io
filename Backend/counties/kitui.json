@@ -1,0 +1,21 @@
+{
+    "place_id": 33614006,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495547,
+    "lat": "-1.5642219",
+    "lon": "38.3728116",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.445106852093902,
+    "addresstype": "state",
+    "name": "Kitui County",
+    "display_name": "Kitui County, Kenya",
+    "boundingbox": [
+      "-3.0707527",
+      "-0.0554329",
+      "37.5955253",
+      "39.0761161"
+    ]
+  }

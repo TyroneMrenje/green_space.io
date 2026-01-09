@@ -1,0 +1,21 @@
+{
+    "place_id": 38951554,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495564,
+    "lat": "2.7655658",
+    "lon": "35.5977228",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.448518585959993,
+    "addresstype": "state",
+    "name": "Turkana County",
+    "display_name": "Turkana County, Kenya",
+    "boundingbox": [
+      "0.9112774",
+      "4.6200000",
+      "33.9877616",
+      "36.7252860"
+    ]
+  }

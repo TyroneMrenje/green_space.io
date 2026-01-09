@@ -1,0 +1,21 @@
+{
+    "place_id": 38849159,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495566,
+    "lat": "1.9394402",
+    "lon": "40.0247360",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.455344258329994,
+    "addresstype": "state",
+    "name": "Wajir County",
+    "display_name": "Wajir County, Kenya",
+    "boundingbox": [
+      "0.1810173",
+      "3.6986348",
+      "38.8887382",
+      "40.9946600"
+    ]
+  }

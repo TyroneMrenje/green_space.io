@@ -1,0 +1,21 @@
+{
+    "place_id": 33204807,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3338145,
+    "lat": "-1.2779366",
+    "lon": "35.4774228",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.446645501670124,
+    "addresstype": "state",
+    "name": "Narok",
+    "display_name": "Narok, Kenya",
+    "boundingbox": [
+      "-2.1054817",
+      "-0.4567390",
+      "34.5905204",
+      "36.3480888"
+    ]
+  }

@@ -1,0 +1,21 @@
+{
+    "place_id": 33014019,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3977580,
+    "lat": "-0.8317087",
+    "lon": "37.0049216",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.441778352748401,
+    "addresstype": "state",
+    "name": "Murang'a County",
+    "display_name": "Murang'a County, Kenya",
+    "boundingbox": [
+      "-1.0960447",
+      "-0.5673347",
+      "36.7064872",
+      "37.4213309"
+    ]
+  }

@@ -1,0 +1,21 @@
+{
+    "place_id": 33865583,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495562,
+    "lat": "-0.1937081",
+    "lon": "37.9614050",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.435617943401833,
+    "addresstype": "state",
+    "name": "Tharaka-Nithi",
+    "display_name": "Tharaka-Nithi, Kenya",
+    "boundingbox": [
+      "-0.4535652",
+      "0.0652336",
+      "37.3085380",
+      "38.3090873"
+    ]
+  }

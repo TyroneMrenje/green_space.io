@@ -1,0 +1,22 @@
+
+  {
+    "place_id": 33210474,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3338140,
+    "lat": "-0.7389425",
+    "lon": "34.7539855",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.442390300430032,
+    "addresstype": "state",
+    "name": "Kisii County",
+    "display_name": "Kisii County, Kenya",
+    "boundingbox": [
+      "-0.9741666",
+      "-0.5035847",
+      "34.6081332",
+      "35.0139884"
+    ]
+  }

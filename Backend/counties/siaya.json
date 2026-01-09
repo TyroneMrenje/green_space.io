@@ -1,0 +1,21 @@
+{
+    "place_id": 33879960,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3486291,
+    "lat": "-0.0604013",
+    "lon": "34.2001350",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.44406030576409,
+    "addresstype": "state",
+    "name": "Siaya County",
+    "display_name": "Siaya County, Kenya",
+    "boundingbox": [
+      "-0.4312923",
+      "0.3110222",
+      "33.9491227",
+      "34.5599418"
+    ]
+  }

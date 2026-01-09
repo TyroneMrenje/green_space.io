@@ -1,0 +1,21 @@
+{
+    "place_id": 33810182,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495557,
+    "lat": "-0.3917064",
+    "lon": "36.4977397",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.444911913903137,
+    "addresstype": "state",
+    "name": "Nyandarua",
+    "display_name": "Nyandarua, Kenya",
+    "boundingbox": [
+      "-0.9214000",
+      "0.1374382",
+      "36.2015433",
+      "36.7363334"
+    ]
+  }

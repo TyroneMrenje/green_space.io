@@ -1,0 +1,23 @@
+[
+  {
+    "place_id": 33231805,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 14649074,
+    "lat": "-0.7196054",
+    "lon": "35.2399625",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.441573072992032,
+    "addresstype": "state",
+    "name": "Bomet",
+    "display_name": "Bomet, Kenya",
+    "boundingbox": [
+      "-1.0371834",
+      "-0.4015554",
+      "35.0129433",
+      "35.5878959"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+    "place_id": 33702845,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3495540,
+    "lat": "-0.5359479",
+    "lon": "37.6652884",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.44504193814545,
+    "addresstype": "state",
+    "name": "Embu",
+    "display_name": "Embu, Kenya",
+    "boundingbox": [
+      "-0.9181648",
+      "-0.1520515",
+      "37.2678886",
+      "37.9365072"
+    ]
+  }

@@ -1,0 +1,21 @@
+{
+    "place_id": 32876408,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3486020,
+    "lat": "-2.1217170",
+    "lon": "36.7862550",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.447275927045373,
+    "addresstype": "state",
+    "name": "Kajiado County",
+    "display_name": "Kajiado County, Kenya",
+    "boundingbox": [
+      "-3.1961469",
+      "-1.0467689",
+      "36.0007377",
+      "37.9379325"
+    ]
+  }

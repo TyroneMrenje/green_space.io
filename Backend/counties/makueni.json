@@ -1,0 +1,21 @@
+{
+    "place_id": 32912306,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 3492708,
+    "lat": "-2.2570930",
+    "lon": "37.8771715",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "importance": 0.441229481330408,
+    "addresstype": "state",
+    "name": "Makueni",
+    "display_name": "Makueni, Kenya",
+    "boundingbox": [
+      "-2.9946237",
+      "-1.5176177",
+      "37.1427055",
+      "38.5205115"
+    ]
+  }
